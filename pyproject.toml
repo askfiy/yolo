@@ -1,0 +1,12 @@
+[project]
+name = "delta-force-yolo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "labelimg>=1.8.6",
+    "matplotlib>=3.10.6",
+    "perlin-noise>=1.14",
+    "ultralytics>=8.3.203",
+]
